@@ -23,7 +23,7 @@ base64 = "0.22.1"
 async-trait = "0.1.83"
 sqlx = { version = "0.8.2", features = ["runtime-tokio-rustls", "sqlite", "macros"] }
 toml = "0.8.19"
-reqwest = { version = "0.12.9", features = ["json"] }
+reqwest = { version = "0.12.9", default-features = false, features = ["json", "rustls-tls"] }
 tracing = "0.1.40"
 tracing-subscriber = { version = "0.3.18", features = ["env-filter", "fmt"] }
 clap = { version = "4.5.21", features = ["derive"] }
