@@ -1,0 +1,5 @@
+cherry-server (0.1.0) bookworm; urgency=low
+
+  * Initial packaging of cherry-server for dwdc.club.
+
+ -- Duke H3 <admin@dwdc.club>  Sun, 17 Aug 2026 00:00:00 +0000

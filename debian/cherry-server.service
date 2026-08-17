@@ -1,0 +1,15 @@
+[Unit]
+Description=Cherry Blossom Media Server
+After=network.target
+
+[Service]
+Type=simple
+User=cherry
+Group=cherry
+ExecStart=/usr/bin/cherry-server --config /etc/cherry-server/config.toml
+Restart=on-failure
+RestartSec=5
+StateDirectory=cherry-server
+
+[Install]
+WantedBy=multi-user.target

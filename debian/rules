@@ -1,0 +1,17 @@
+#!/usr/bin/make -f
+
+%:
+	dh $@
+
+override_dh_auto_build:
+	mkdir -p .cargo
+	cargo vendor vendor > .cargo/config.toml
+	cargo build --frozen --release
+
+override_dh_auto_install:
+	install -Dm755 target/release/cherry-server \
+	  debian/cherry-server/usr/bin/cherry-server
+	install -Dm644 debian/cherry-server.toml \
+	  debian/cherry-server/etc/cherry-server/config.toml
+	install -dm755 debian/cherry-server/var/lib/cherry-server/blobs
+	install -dm755 debian/cherry-server/var/lib/cherry-server/db

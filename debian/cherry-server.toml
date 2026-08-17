@@ -1,0 +1,36 @@
+database_directory = '/var/lib/cherry-server/db'
+files_directory = '/var/lib/cherry-server/blobs'
+server_url = 'https://blossom.dwdc.club'
+host = '127.0.0.1:3334'
+
+[get]
+require_auth = false
+
+[upload]
+enabled = true
+max_size = 50
+
+[upload.public_key_filter]
+enabled = true
+mode = "Whitelist"
+public_keys = [
+    "4ed849f7719e542dee664bbb9b0f0befa0bfebc2eac81d5d57199557aa991fe5",
+]
+
+[upload.mimetype_filter]
+enabled = true
+mode = "Whitelist"
+mime_types = [
+    "image/png",
+    "image/jpg",
+    "image/jpeg",
+    "image/webp",
+    "image/gif",
+    "video/mp4",
+]
+
+[list]
+require_auth = false
+
+[mirror]
+enable = false

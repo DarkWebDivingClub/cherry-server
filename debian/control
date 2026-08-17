@@ -1,0 +1,12 @@
+Source: cherry-server
+Section: web
+Priority: optional
+Maintainer: Duke H3 <admin@dwdc.club>
+Build-Depends: debhelper-compat (= 13)
+
+Package: cherry-server
+Architecture: amd64
+Depends: ${shlibs:Depends}, ${misc:Depends}
+Description: Blossom media server for Nostr
+ A content-addressed blob storage server implementing the
+ Blossom protocol with Nostr-signed upload authentication.
