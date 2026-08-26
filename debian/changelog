@@ -1,3 +1,9 @@
+cherry-server (0.1.1) resolute; urgency=medium
+
+  * Add sysusers.d file to create cherry system user on install.
+
+ -- Duke H3 <admin@dwdc.club>  Tue, 26 Aug 2026 18:30:00 +0000
+
 cherry-server (0.1.0) resolute; urgency=low
 
   * Initial packaging of cherry-server for dwdc.club.

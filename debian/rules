@@ -13,5 +13,7 @@ override_dh_auto_install:
 	  debian/cherry-server/usr/bin/cherry-server
 	install -Dm644 debian/cherry-server.toml \
 	  debian/cherry-server/etc/cherry-server/config.toml
+	install -Dm644 debian/cherry-server.sysusers \
+	  debian/cherry-server/usr/lib/sysusers.d/cherry-server.conf
 	install -dm755 debian/cherry-server/var/lib/cherry-server/blobs
 	install -dm755 debian/cherry-server/var/lib/cherry-server/db
