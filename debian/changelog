@@ -1,4 +1,4 @@
-cherry-server (0.1.0) bookworm; urgency=low
+cherry-server (0.1.0) resolute; urgency=low
 
   * Initial packaging of cherry-server for dwdc.club.
 
